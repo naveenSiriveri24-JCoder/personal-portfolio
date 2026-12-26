@@ -1,0 +1,332 @@
+
+/* MAIN SECTION */
+.projects-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 110px 8%;
+  background: #050418;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* SECTION HEADING */
+.projects-heading {
+  width: 100%;
+  max-width: 1100px;
+  margin-bottom: 55px;
+}
+
+.projects-heading h2 {
+  font-size: 42px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.projects-heading h2 span {
+  color: #a78bfa;
+}
+
+.projects-heading p {
+  color: #a5a5ba;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* CAROUSEL */
+.projects-carousel {
+  width: 100%;
+  max-width: 1100px;
+  overflow: hidden;
+}
+
+/* PROJECT GRID */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+
+  animation: projectSlide 0.5s ease;
+}
+
+/* SLIDE ANIMATION */
+@keyframes projectSlide {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* PROJECT CARD */
+.project-card {
+  min-height: 360px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.07),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 20px;
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  transition: all 0.4s ease;
+}
+
+/* DECORATIVE GLOW */
+.project-card::before {
+  content: "";
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  top: -100px;
+  right: -70px;
+
+  background: rgba(167, 139, 250, 0.12);
+  filter: blur(50px);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+/* CARD HOVER */
+.project-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(167, 139, 250, 0.7);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.3),
+    0 0 25px rgba(167, 139, 250, 0.1);
+}
+
+/* PROJECT NUMBER */
+.project-number {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+
+  color: #a78bfa;
+  margin-bottom: 25px;
+}
+
+/* CARD CONTENT */
+.project-content h3 {
+  font-size: 23px;
+  color: #ffffff;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.project-content p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #b8b8cc;
+  margin-bottom: 25px;
+}
+
+/* TECHNOLOGY TAGS */
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.project-technologies span {
+  padding: 7px 12px;
+
+  font-size: 12px;
+  color: #c4b5fd;
+
+  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 20px;
+
+  transition: all 0.3s ease;
+}
+
+.project-technologies span:hover {
+  color: #ffffff;
+  background: rgba(167, 139, 250, 0.25);
+  border-color: #a78bfa;
+}
+
+/* CARD FOOTER */
+.project-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 30px;
+}
+
+.project-footer span {
+  color: #a5a5ba;
+  font-size: 13px;
+}
+
+/* ARROW BUTTON */
+.project-link {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(167, 139, 250, 0.15);
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  border-radius: 50%;
+
+  color: #c4b5fd;
+  font-size: 16px;
+
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.project-link:hover {
+  background: #a78bfa;
+  color: #050418;
+  transform: rotate(45deg);
+}
+
+/* CAROUSEL CONTROLS */
+.projects-controls {
+  width: 100%;
+  max-width: 1100px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 35px;
+}
+
+/* PAGINATION */
+.projects-pagination {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  color: #a78bfa;
+  font-size: 13px;
+}
+
+.pagination-line {
+  width: 100px;
+  height: 3px;
+
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.pagination-progress {
+  height: 100%;
+  background: #a78bfa;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* NAVIGATION BUTTONS */
+.projects-arrows {
+  display: flex;
+  gap: 12px;
+}
+
+.carousel-btn {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: 50%;
+
+  color: #c4b5fd;
+  font-size: 22px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: #a78bfa;
+  color: #050418;
+  transform: scale(1.08);
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+  .projects-section {
+    padding: 100px 5%;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+
+  .project-content h3 {
+    font-size: 20px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .projects-section {
+    padding: 100px 6% 70px;
+  }
+
+  .projects-heading h2 {
+    font-size: 34px;
+  }
+
+  .projects-heading p {
+    font-size: 14px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    min-height: 320px;
+    padding: 25px;
+  }
+
+  .project-content h3 {
+    font-size: 21px;
+  }
+
+  .projects-controls {
+    margin-top: 25px;
+  }
+}
