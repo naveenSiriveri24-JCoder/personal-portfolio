@@ -24,7 +24,7 @@ const Home = () => {
 
       </div>
       <div className='photo-section'>
-        <img src="photo.png" alt="" />
+        <img src="giff.gif" alt="" />
       </div>
     </section>
     </>

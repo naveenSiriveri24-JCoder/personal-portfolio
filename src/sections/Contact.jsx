@@ -70,7 +70,7 @@ function Contact() {
 
               <div>
                 <span>Email Me</span>
-                <h4>your-email@gmail.com</h4>
+                <h4>naveensiriveri.24@gmail.com</h4>
               </div>
 
               <FaArrowUpRightFromSquare className="detail-arrow" />
@@ -95,7 +95,7 @@ function Contact() {
             <div className="social-links">
 
               <a
-                href="https://github.com/your-username"
+                href="https://github.com/naveenSiriveri24-JCoder"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"

@@ -1,7 +1,7 @@
 
 .about-section {
   width: 100%;
-  min-height: 65vh;
+  min-height: 57vh;
   padding-inline: 100px;
   background: #050418;
   display: flex;
@@ -17,7 +17,7 @@
   font-weight: 700;
   color: #ffffff;
   text-align: start;
-  margin-bottom: 60px;
+  margin-bottom: 10px;
 }
 
 .section-title span {

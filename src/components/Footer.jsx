@@ -35,7 +35,7 @@ function Footer() {
         <div className="footer-socials">
 
           <a
-            href="https://github.com/your-username"
+            href="https://github.com/naveenSiriveri24-JCoder"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -66,7 +66,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <p>
-          © {currentYear} Your Name. All rights reserved.
+          © {currentYear} Naveen Siriveri. All rights reserved.
         </p>
 
         <p className="footer-credit">
@@ -74,14 +74,6 @@ function Footer() {
         </p>
 
       </div>
-
-      <button
-        className="footer-top-btn"
-        onClick={scrollToTop}
-        aria-label="Scroll to top"
-      >
-        <FaArrowUp />
-      </button>
 
     </footer>
   );

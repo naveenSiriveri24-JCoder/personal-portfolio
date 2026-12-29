@@ -1,10 +1,7 @@
 
 .contact-section {
   width: 100%;
-  min-height: 100vh;
-  padding: 110px 8% 80px;
   background: #050418;
-
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -374,7 +371,9 @@
 /* Responsive design */
 
 @media (max-width: 900px) {
-
+  .contact-section {
+    padding: 100px 6% 60px;
+  }
   .contact-container {
     grid-template-columns: 1fr;
     gap: 40px;

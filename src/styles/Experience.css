@@ -121,7 +121,7 @@
   .experience-card,
   .experience-card:nth-child(odd),
   .experience-card:nth-child(even) {
-    width: 100%;
+    width: 100.9%;
     align-self: flex-end;
   }
 

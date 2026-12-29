@@ -42,7 +42,7 @@ function Navbar() {
           <FaGithub />
         </a>
 
-        <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+        <a href="https://github.com/naveenSiriveri24-JCoder" target="_blank" rel="noreferrer">
           <FaLinkedin />
         </a>
       </div>

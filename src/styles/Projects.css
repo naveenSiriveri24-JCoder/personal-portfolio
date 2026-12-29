@@ -2,14 +2,12 @@
 /* MAIN SECTION */
 .projects-section {
   width: 100%;
-  min-height: 100vh;
-  padding: 110px 8%;
+  padding-inline: 100px ;
   background: #050418;
 
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
 }
 
 /* SECTION HEADING */
@@ -56,6 +54,7 @@
   from {
     opacity: 0;
     transform: translateX(35px);
+    
   }
 
   to {
@@ -111,13 +110,14 @@
 
 /* CARD HOVER */
 .project-card:hover {
-  transform: translateY(-8px);
 
   border-color: rgba(167, 139, 250, 0.7);
 
   box-shadow:
     0 15px 40px rgba(0, 0, 0, 0.3),
     0 0 25px rgba(167, 139, 250, 0.1);
+  
+  
 }
 
 /* PROJECT NUMBER */
