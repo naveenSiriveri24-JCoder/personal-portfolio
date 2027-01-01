@@ -25,7 +25,7 @@ function Footer() {
       <div className="footer-container">
 
         <div className="footer-brand">
-          <h2>Your<span>Portfolio.</span></h2>
+          <h2>Naveen<span>JCoder.</span></h2>
           <p>
             Building modern web experiences with passion,
             creativity and clean code.
@@ -44,7 +44,7 @@ function Footer() {
           </a>
 
           <a
-            href="https://linkedin.com/in/your-username"
+            href="https://www.linkedin.com/in/naveen-siriveri-457a8631b"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -53,8 +53,10 @@ function Footer() {
           </a>
 
           <a
-            href="mailto:your-email@gmail.com"
-            aria-label="Email"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=naveensiriveri.24@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Send Email"
           >
             <FaEnvelope />
           </a>
@@ -66,7 +68,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <p>
-          © {currentYear} Naveen Siriveri. All rights reserved.
+          © {currentYear} Naveen Siriveri's Portfolio. All rights reserved.
         </p>
 
         <p className="footer-credit">

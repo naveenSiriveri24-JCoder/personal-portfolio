@@ -3,9 +3,10 @@ import "../styles/Experience.css";
 
 function Experience() {
   const experiences = [
+
     {
       role: "Java Full Stack Developer",
-      company: "Current Company",
+      company: "Highspring India LLP",
       duration: "2024 - Present",
       type: "Full-Time",
       points: [
@@ -21,7 +22,8 @@ function Experience() {
         "React",
         "SQL",
         "REST APIs",
-        "Spring Data JPA"
+        "Spring Data JPA",
+        "Java Script"
       ]
     },
     {

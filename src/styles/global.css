@@ -26,3 +26,7 @@ body {
   width: 100%;
   position: relative;
 }
+
+section {
+  scroll-margin-top: 85px;
+}

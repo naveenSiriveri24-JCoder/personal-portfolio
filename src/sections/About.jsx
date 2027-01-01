@@ -1,5 +1,7 @@
 import "../styles/About.css";
-
+import {
+  FaDownload
+} from "react-icons/fa6";
 function About() {
   return (
     <section id="about" className="about-section">
@@ -14,17 +16,17 @@ function About() {
 
           <p>
             I'm a passionate Java Full Stack Developer
-            with a background in Electrical Engineering.
+            focused on building modern, scalable web applications.
 
-            I enjoy developing modern web applications
-            using Java, Spring Boot, React and SQL.
+            I specialize in Java, Spring Boot, React and SQL, 
+            developing efficient and user-friendly solutions.
 
-            I love solving problems, exploring new
-            technologies and building practical solutions.
+            I enjoy solving complex problems, exploring new technologies 
+            and transforming ideas into impactful applications.
           </p>
 
-          <a href="/resume.pdf" download className="resume-btn">
-            Download Resume
+          <a href="/assets/Siriveri_Naveen_Resume.pdf" download="Siriveri_Naveen_Resume.pdf" className="resume-btn">
+            Download Resume <FaDownload />
           </a>
 
         </div>

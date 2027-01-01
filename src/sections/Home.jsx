@@ -1,5 +1,15 @@
 import React from 'react'
 import "../styles/Home.css"
+import {
+  FaBriefcase,
+  FaEnvelope,
+} from "react-icons/fa6";
+const handlebtns = () => {
+                document.getElementById("contact")?.scrollIntoView({
+                  behavior: "smooth"
+                });
+              }
+
 const Home = () => {
   return (
     <>
@@ -18,8 +28,14 @@ const Home = () => {
           using Java, Spring Boot and React.
         </p>
         <div className='contact-btn'>
-          <button>Hire Me</button>
-          <button>Contact Me</button>
+          <button onClick={handlebtns}>
+            Hire Me
+             <FaBriefcase />
+          </button>
+          <button onClick={handlebtns}>
+                Contact Me
+                <FaEnvelope />
+          </button>
         </div>
 
       </div>

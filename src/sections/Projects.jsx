@@ -9,6 +9,62 @@ function Projects() {
 
   const projects = [
     {
+      title: "Med Sync – Hospital Management System",
+
+      description:
+        "A full-stack Hospital Management System designed to manage staff details, patient records, bed availability and appointment scheduling. Features secure role-based authentication, 65+ RESTful APIs and a responsive React interface.",
+
+      technologies: [
+        "Java",
+        "Spring Boot",
+        "Spring Data JPA",
+        "Spring Security",
+        "React",
+        "MySQL",
+        "SQL",
+        "Microservices",
+        "REST APIs",
+        "JavaScript"
+      ],
+
+      github: "https://github.com/your-username/med-sync"
+    },
+    {
+      title: "ExpenseFlow - Expense Tracker",
+      description:
+        "A personal expense tracking application designed to manage monthly expenses, monitor bills and organize financial records through a simple and user-friendly interface.",
+
+      technologies: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PWA",
+        "Fire-Store",
+        "OneSignal",
+        "Google Sheets",
+        "Test_User_PIN : 1999"
+      ],
+
+      github: "https://naveensiriveri24-jcoder.github.io/index.html"
+    },
+    {
+      title: "Weather Forecast Application",
+
+      description:
+        "A responsive weather application built using HTML, CSS and JavaScript that fetches real-time weather information using the OpenWeather API. Allows users to search for cities and view temperature, weather conditions, humidity and wind speed with dynamically updated weather information.",
+
+      technologies: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "OpenWeather API",
+        "REST API",
+        "Fetch API"
+      ],
+
+      github: "https://naveensiriveri24-jcoder.github.io/WeatherProject/"
+    },    
+    {
       title: "Online Course Management System",
       description:
         "A full-stack web application that allows students to enroll in courses and manage their learning activities. Includes admin management, authentication and course management features.",
@@ -24,23 +80,6 @@ function Projects() {
 
       github: "https://github.com/your-username/online-course-management"
     },
-
-    {
-      title: "ExpenseFlow - Expense Tracker",
-      description:
-        "A personal expense tracking application designed to manage monthly expenses, monitor bills and organize financial records through a simple and user-friendly interface.",
-
-      technologies: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "PWA",
-        "Google Sheets"
-      ],
-
-      github: "https://github.com/your-username/expenseflow"
-    },
-
     {
       title: "Employee Management System",
       description:

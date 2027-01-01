@@ -14,7 +14,9 @@ import {
   SiSpringsecurity,
   SiHibernate,
   SiGit,
-  SiGithub
+  SiGithub,
+  SiFirebase,
+  SiPostman
 } from "react-icons/si";
 
 function Skills() {
@@ -27,6 +29,7 @@ function Skills() {
         "Building scalable backend applications and REST APIs using Java and Spring Boot.",
       skills: [
         { name: "Java", icon: FaJava },
+        { name: "Hibernate", icon: SiHibernate },
         { name: "Spring Boot", icon: SiSpringboot },
         { name: "Microservices", icon: FaCubes },
         { name: "Spring Security", icon: SiSpringsecurity }
@@ -53,7 +56,8 @@ function Skills() {
         "Managing relational databases, writing SQL queries and handling application data.",
       skills: [
         { name: "MySQL", icon: SiMysql },
-        { name: "Hibernate", icon: SiHibernate }
+        { name: "Firebase Firestore", icon: SiFirebase }
+        
       ]
     },
     {
@@ -63,7 +67,8 @@ function Skills() {
         "Using development tools and version control to build, test and manage applications.",
       skills: [
         { name: "Git", icon: SiGit },
-        { name: "GitHub", icon: SiGithub }
+        { name: "GitHub", icon: SiGithub },
+        { name: "Postman", icon: SiPostman }
       ]
     }
   ];
